@@ -1,5 +1,7 @@
 # 边界之外 · OBUE 频谱实验室
 
+[在线体验](https://fengxiaolong886.github.io/OBUE-Spectrum-Lab/)
+
 以 Three.js r170 实现的五幕交互射频教学课件，包含二维/三维频谱、简化 OFDM 与功放模型、测量带宽积分、示意限值判断和 120 秒中文视频演示。2026-11-01 从历史工作区整理为独立项目。
 
 ## 一键打开（Windows）
