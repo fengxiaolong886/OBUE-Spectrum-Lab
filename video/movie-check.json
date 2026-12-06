@@ -1,0 +1,1457 @@
+{
+  "errors": [],
+  "determinism": [
+    {
+      "t": 8,
+      "same": false,
+      "difference": {
+        "max": 5,
+        "mean": 0.00006944444444444444,
+        "pixels": 221
+      }
+    },
+    {
+      "t": 38,
+      "same": false,
+      "difference": {
+        "max": 9,
+        "mean": 0.00037454989711934155,
+        "pixels": 1488
+      }
+    },
+    {
+      "t": 54,
+      "same": false,
+      "difference": {
+        "max": 4,
+        "mean": 0.00023807227366255145,
+        "pixels": 1012
+      }
+    },
+    {
+      "t": 65,
+      "same": false,
+      "difference": {
+        "max": 2,
+        "mean": 0.00005272633744855967,
+        "pixels": 152
+      }
+    },
+    {
+      "t": 81,
+      "same": false,
+      "difference": {
+        "max": 3,
+        "mean": 0.00024498456790123457,
+        "pixels": 1059
+      }
+    },
+    {
+      "t": 101,
+      "same": false,
+      "difference": {
+        "max": 3,
+        "mean": 0.00010898919753086419,
+        "pixels": 387
+      }
+    },
+    {
+      "t": 117,
+      "same": false,
+      "difference": {
+        "max": 7,
+        "mean": 0.00015817901234567902,
+        "pixels": 376
+      }
+    }
+  ],
+  "states": [
+    {
+      "time": 1,
+      "chapter": 0,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 37.0003780997468,
+      "reading": false,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -36.091840416978286,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 24.091840416978286,
+        "pass": true
+      },
+      "failures": 0,
+      "scope": "",
+      "subtitle": "无线发射的能量，并不会完全停留在我们希望的信道里。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 20.6875,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 8,
+      "chapter": 0,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 37.0003780997468,
+      "reading": false,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -36.091840416978286,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 24.091840416978286,
+        "pass": true
+      },
+      "failures": 0,
+      "scope": "",
+      "subtitle": "工作频段无用发射，是检查规定区域内额外能量的基站射频指标。",
+      "camera": {
+        "yaw": 0.44,
+        "pitch": 0.49,
+        "radius": 16.5,
+        "targetX": 0.8,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 14,
+      "chapter": 0,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 37.0003780997468,
+      "reading": false,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -36.091840416978286,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 24.091840416978286,
+        "pass": true
+      },
+      "failures": 0,
+      "scope": "channel",
+      "subtitle": "青色是有用信号，透明切面标出二十兆赫兹信道的边缘。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 18,
+      "chapter": 0,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 37.0003780997468,
+      "reading": false,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -36.091840416978286,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 24.091840416978286,
+        "pass": true
+      },
+      "failures": 0,
+      "scope": "edges",
+      "subtitle": "工作频段、频率偏移和适用的测量范围，是不同的概念。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 22,
+      "chapter": 0,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 37.0003780997468,
+      "reading": false,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -36.091840416978286,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 24.091840416978286,
+        "pass": true
+      },
+      "failures": 0,
+      "scope": "operating",
+      "subtitle": "工作频段、频率偏移和适用的测量范围，是不同的概念。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 26,
+      "chapter": 0,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 37.0003780997468,
+      "reading": false,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -36.091840416978286,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 24.091840416978286,
+        "pass": true
+      },
+      "failures": 0,
+      "scope": "measurement",
+      "subtitle": "真正的范围由标准与配置确定。这里采用明确标注的教学示意。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 33,
+      "chapter": 1,
+      "params": {
+        "power": 40,
+        "backoff": 7.2,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 32.69761391032355,
+      "reading": false,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -21.146345568040843,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 9.146345568040843,
+        "pass": true
+      },
+      "failures": 11,
+      "scope": "",
+      "subtitle": "信号经过功率放大器，包络峰值逐渐进入非线性区。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 38,
+      "chapter": 1,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 36.475904861751914,
+      "reading": false,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -5.283912005625955,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": -6.716087994374045,
+        "pass": false
+      },
+      "failures": 297,
+      "scope": "",
+      "subtitle": "峰值被压缩，波形发生变化，频谱裙边随之向外生长。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 49,
+      "chapter": 1,
+      "params": {
+        "power": 40,
+        "backoff": 6.9,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 32.98372508279613,
+      "reading": false,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -19.87451254052811,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 7.874512540528109,
+        "pass": true
+      },
+      "failures": 11,
+      "scope": "",
+      "subtitle": "增加功放回退，峰值驱动降低，谱再生减弱，输出功率也下降。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 54,
+      "chapter": 2,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 12.095235664340361,
+      "bw": 1,
+      "view": "3d",
+      "actual": 36.475904861751914,
+      "reading": true,
+      "measurement": {
+        "center": 12.095235664340361,
+        "bw": 1,
+        "offset": 2.095235664340361,
+        "value": -4.255001369513729,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": -7.744998630486271,
+        "pass": false
+      },
+      "failures": 297,
+      "scope": "",
+      "subtitle": "扫描窗口覆盖一段频率，并收集窗口内的功率。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 0
+    },
+    {
+      "time": 59,
+      "chapter": 2,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "2d",
+      "actual": 36.475904861751914,
+      "reading": true,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -5.283912005625955,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": -6.716087994374045,
+        "pass": false
+      },
+      "failures": 297,
+      "scope": "",
+      "subtitle": "曲线高度是功率谱密度，单位是分贝毫瓦每兆赫兹。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 0
+    },
+    {
+      "time": 65,
+      "chapter": 2,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "2d",
+      "actual": 36.475904861751914,
+      "reading": true,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -5.283912005625955,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": -6.716087994374045,
+        "pass": false
+      },
+      "failures": 297,
+      "scope": "",
+      "subtitle": "窗口把线性功率相加，再换算成分贝毫瓦，得到积分读数。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 0.6994740796393684
+    },
+    {
+      "time": 70,
+      "chapter": 2,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 0.1,
+      "view": "2d",
+      "actual": 36.475904861751914,
+      "reading": true,
+      "measurement": {
+        "center": 14,
+        "bw": 0.1,
+        "offset": 4,
+        "value": -15.947051363647894,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": false,
+        "limit": null,
+        "margin": null,
+        "pass": null
+      },
+      "failures": 297,
+      "scope": "",
+      "subtitle": "改变带宽，结果也会改变。单点高度不等于窗口功率。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 75,
+      "chapter": 2,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "2d",
+      "actual": 36.475904861751914,
+      "reading": true,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -5.283912005625955,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": -6.716087994374045,
+        "pass": false
+      },
+      "failures": 297,
+      "scope": "",
+      "subtitle": "比较时，数值、单位和规定测量带宽，必须一起看。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 81,
+      "chapter": 3,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 36.475904861751914,
+      "reading": true,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -5.283912005625955,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": -6.716087994374045,
+        "pass": false
+      },
+      "failures": 297,
+      "scope": "",
+      "subtitle": "这个示意窗口，测得负五点三分贝毫瓦，限值是负十二。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 86,
+      "chapter": 3,
+      "params": {
+        "power": 40,
+        "backoff": 3,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 36.475904861751914,
+      "reading": true,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -5.283912005625955,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": -6.716087994374045,
+        "pass": false
+      },
+      "failures": 297,
+      "scope": "",
+      "subtitle": "因此超出约六点七分贝。红色只标记积分超限的位置。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 90,
+      "chapter": 4,
+      "params": {
+        "power": 40,
+        "backoff": 5.5,
+        "filter": 0,
+        "dpd": false
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 34.293379013900335,
+      "reading": true,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -14.188140608375537,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 2.1881406083755373,
+        "pass": true
+      },
+      "failures": 122,
+      "scope": "",
+      "subtitle": "先增加回退，减少失真，代价是输出功率下降。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 95,
+      "chapter": 4,
+      "params": {
+        "power": 40,
+        "backoff": 8,
+        "filter": 0,
+        "dpd": true
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 32.00051546898869,
+      "reading": true,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -41.07978237551809,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 29.079782375518093,
+        "pass": true
+      },
+      "failures": 11,
+      "scope": "",
+      "subtitle": "再开启理想化线性化，补偿可逆失真，但增加实现复杂度。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 101,
+      "chapter": 4,
+      "params": {
+        "power": 40,
+        "backoff": 8,
+        "filter": 18,
+        "dpd": true
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 32.00036428486224,
+      "reading": true,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -54.17508210973601,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 42.17508210973601,
+        "pass": true
+      },
+      "failures": 0,
+      "scope": "",
+      "subtitle": "加入带外滤波，继续抑制泄漏。实际滤波器也有损耗与实现代价。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 106,
+      "chapter": 4,
+      "params": {
+        "power": 40,
+        "backoff": 8,
+        "filter": 18,
+        "dpd": true
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 32.00036428486224,
+      "reading": true,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -54.17508210973601,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 42.17508210973601,
+        "pass": true
+      },
+      "failures": 0,
+      "scope": "",
+      "subtitle": "工作频段无用发射看绝对功率；邻信道泄漏比看功率之比。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 111,
+      "chapter": 4,
+      "params": {
+        "power": 40,
+        "backoff": 8,
+        "filter": 18,
+        "dpd": true
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 32.00036428486224,
+      "reading": true,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -54.17508210973601,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 42.17508210973601,
+        "pass": true
+      },
+      "failures": 0,
+      "scope": "",
+      "subtitle": "杂散发射关注杂散域。三者不同，也不直接等同于网速或覆盖。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 19,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    },
+    {
+      "time": 117,
+      "chapter": 4,
+      "params": {
+        "power": 40,
+        "backoff": 8,
+        "filter": 18,
+        "dpd": true
+      },
+      "limits": [
+        {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        {
+          "start": 5,
+          "end": 15,
+          "bw": 1,
+          "limit": -20
+        },
+        {
+          "start": 15,
+          "end": 30,
+          "bw": 1,
+          "limit": -28
+        }
+      ],
+      "center": 14,
+      "bw": 1,
+      "view": "3d",
+      "actual": 32.00036428486224,
+      "reading": false,
+      "measurement": {
+        "center": 14,
+        "bw": 1,
+        "offset": 4,
+        "value": -54.17508210973601,
+        "seg": {
+          "start": 0,
+          "end": 5,
+          "bw": 1,
+          "limit": -12
+        },
+        "valid": true,
+        "limit": -12,
+        "margin": 42.17508210973601,
+        "pass": true
+      },
+      "failures": 0,
+      "scope": "",
+      "subtitle": "它关注规定频率范围和测量条件下，额外发射是否满足限值。",
+      "camera": {
+        "yaw": 0.36,
+        "pitch": 0.49,
+        "radius": 20.982167352537722,
+        "targetX": 0,
+        "targetY": 2.1,
+        "targetZ": 0
+      },
+      "integrationProgress": 1
+    }
+  ],
+  "interactivePreserved": true
+}

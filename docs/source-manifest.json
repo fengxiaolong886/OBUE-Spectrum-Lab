@@ -1,0 +1,217 @@
+{
+  "title": "边界之外 · OBUE 频谱实验室",
+  "organized_on": "2026-11-01",
+  "source_directory": "D:\\ProjectCenter\\Codex_working\\2026-10-11\\three-js-obue-obue-obue-obue\\work\\obue-site",
+  "sites_project_id": "appgprj_6acb886c0a288191bffc822a705883ce",
+  "sites_latest_saved_version": 2,
+  "baseline_commit": "d700c94fd5528dfde18f944187b70ec1c6c1f284",
+  "live_url": "https://obue-energy-frontier.nutty-gnome-9165.chatgpt.site",
+  "source_files": [
+    {
+      "path": ".gitignore",
+      "sha256": "d67e4c0cb40a9e4fe07e619e44d0c289f7d138abdf7d1cad6c1bb23f8b4df652",
+      "bytes": 129
+    },
+    {
+      "path": ".openai/hosting.json",
+      "sha256": "7d2a95238195b8b8e09bb45a871565bc8a3b3d16e6c80cfbd9bf16db526823fd",
+      "bytes": 98
+    },
+    {
+      "path": "README.md",
+      "sha256": "af88ab66650360b73834ed0b4192de4058cac1f7290ec5593da34d76bcd4d3b5",
+      "bytes": 6977
+    },
+    {
+      "path": "dist/app.js",
+      "sha256": "0bf0aa0475db69228820806ed3bccd53b0e49a0722d953077befa741105e29da",
+      "bytes": 37200
+    },
+    {
+      "path": "dist/fonts/Inter-var.woff",
+      "sha256": "a54bc9f6ba847df43752bfb35f63aa1599ccc113b58c23bfa07c4dc88976647b",
+      "bytes": 126688
+    },
+    {
+      "path": "dist/fonts/NotoSansSC-500.woff",
+      "sha256": "928d841b1ec663ebce82593568cbc19749fe652f88b8ec960723b7d87b551512",
+      "bytes": 1416188
+    },
+    {
+      "path": "dist/fonts/NotoSansSC-700.woff",
+      "sha256": "dd0d39a9780eb995c499af0c20cca93b1dfdda865da70871a20890b3e406b968",
+      "bytes": 1425340
+    },
+    {
+      "path": "dist/fonts/OFL.txt",
+      "sha256": "67c5d5206b96f8340b95fabd02ae60701e0b20ce2594d976216f1065e5aa3822",
+      "bytes": 4430
+    },
+    {
+      "path": "dist/index.html",
+      "sha256": "77c7fe296e5d809d4c4456fb9f93959bc2ec2992d566b4d7b562694d6999721c",
+      "bytes": 15156
+    },
+    {
+      "path": "dist/media/narration.m4a",
+      "sha256": "cd9b081787eb03f82a9c0883bfcce0f0b9a8d3c7d3808143bb2b4a5793820806",
+      "bytes": 2912652
+    },
+    {
+      "path": "dist/model.js",
+      "sha256": "1554b8f52881e86c9851b332eccf6fe51c15e7d3f211cbd6feb5bb5b11c3cac7",
+      "bytes": 4173
+    },
+    {
+      "path": "dist/movie.css",
+      "sha256": "5fb25909cf838c2ef28df17aa15cfd1bb6918727944153b2aff7b63cc0a96bb7",
+      "bytes": 9550
+    },
+    {
+      "path": "dist/movie.js",
+      "sha256": "f2d12af75986d3fce1959619bbca7600159f36621e92a65d79a6fc60178c5191",
+      "bytes": 8694
+    },
+    {
+      "path": "dist/style.css",
+      "sha256": "bda42fb007c6d06b3af2437d79004be24e4f7d4d45b72a389ec3331f211da7d2",
+      "bytes": 20931
+    },
+    {
+      "path": "dist/timed-cues.json",
+      "sha256": "29080852e8917f8bc1250ddb9194b9f0f7995c0b1a5e2ba0cc666599f5c9c49b",
+      "bytes": 5527
+    },
+    {
+      "path": "dist/vendor/THREE-LICENSE.txt",
+      "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
+      "bytes": 1081
+    },
+    {
+      "path": "dist/vendor/three.module.js",
+      "sha256": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+      "bytes": 1314681
+    },
+    {
+      "path": "package.json",
+      "sha256": "5350dd88b2dba024846e4e3ba00990a61cefeca793e3c3520d75a7e7314170fc",
+      "bytes": 182
+    },
+    {
+      "path": "server.mjs",
+      "sha256": "fd612277d72bb390116dfb2238fd8bcfe64da45e9559b27ce56a36d99a7b074b",
+      "bytes": 991
+    },
+    {
+      "path": "video/ambience.wav",
+      "sha256": "bf2c2f7404f09651c05cf885d97b3655511bf1a4149cc84827221d490395ebb0",
+      "bytes": 11520044
+    },
+    {
+      "path": "video/audio-report.json",
+      "sha256": "13f5fced28808fb76f2dba3bae0989f179e6b1af5d2894bbd7ffa685dd83f4a4",
+      "bytes": 2685
+    },
+    {
+      "path": "video/audio-sync.json",
+      "sha256": "88fd24e92c582fe07e919f39085c189903b55c2756620d1fba7f52111c6e6d03",
+      "bytes": 2666
+    },
+    {
+      "path": "video/compose_movie.py",
+      "sha256": "911e82b53ed0eaeed5f60935b1b4f5b8d6ea9a9d4bd8b1a857e1dc7c697cc6b0",
+      "bytes": 1570
+    },
+    {
+      "path": "video/final-qa.json",
+      "sha256": "3eccaa8ee432ccd24d941653b706c027cd51b7af7c741324950f2d33da73d68c",
+      "bytes": 8124
+    },
+    {
+      "path": "video/mix.wav",
+      "sha256": "43357d4bf7c6275ac5a15571f12300bb8b2d3b2733fed9d72d0a3b805bf99405",
+      "bytes": 23040078
+    },
+    {
+      "path": "video/movie-check.json",
+      "sha256": "71b235808976c5a906bbe6a2c5a169c13c94b53772c7484a585ef35c22eb98c6",
+      "bytes": 29834
+    },
+    {
+      "path": "video/narration.json",
+      "sha256": "bd095b1bdbba8037cc76f84b060c3b1ee50b11d80ce6f95c26acfd80e10ec1c5",
+      "bytes": 2991
+    },
+    {
+      "path": "video/narration.wav",
+      "sha256": "d9468df8a04028abbc24aa4474aa0dd19986819a9c82f3678a901a921ea3ef47",
+      "bytes": 11520044
+    },
+    {
+      "path": "video/prepare_audio.py",
+      "sha256": "bb5b95efbc846c97d15d9d515ed28f69012918010806185e0a9a469dfbf35167",
+      "bytes": 4548
+    },
+    {
+      "path": "video/qa_movie.py",
+      "sha256": "05f8a292848b5e2f78d87056e0c3355669e30ba72f5a89c101f555708f6e4d76",
+      "bytes": 2792
+    },
+    {
+      "path": "video/render-manifest.json",
+      "sha256": "d475dbc8d8c1c557f54af0fc58baa9c23210616c8340872b3907fe934f6e1f79",
+      "bytes": 1456
+    },
+    {
+      "path": "video/render_movie.cjs",
+      "sha256": "cb27e5464cc74e18e4c03e4128659c51324c9c84ff8347a719b9adb929e53b45",
+      "bytes": 4126
+    },
+    {
+      "path": "video/subtitles.srt",
+      "sha256": "081842b96debaac9067763b9c8353b65de00bc0b6e237c13ca7abab0240f944b",
+      "bytes": 2546
+    },
+    {
+      "path": "video/timed-cues.json",
+      "sha256": "29080852e8917f8bc1250ddb9194b9f0f7995c0b1a5e2ba0cc666599f5c9c49b",
+      "bytes": 5527
+    },
+    {
+      "path": "video/tts.ps1",
+      "sha256": "063518f35c150443effab267911d1c384f259cf9ef6a6db90faf79febad5cd6d",
+      "bytes": 816
+    },
+    {
+      "path": "video/交付说明.md",
+      "sha256": "dde192dded9c8fecce53ab87f3d88a350071134c8ea389f9594281b49436adb3",
+      "bytes": 3631
+    },
+    {
+      "path": "video/制作视频.ps1",
+      "sha256": "6d2dad3cdeef06816d9150b61c2f4940eb25b2513bbea5727190c37d6c17f703",
+      "bytes": 797
+    },
+    {
+      "path": "video/旁白与分镜.md",
+      "sha256": "f1d1134e66c8c4ccbb81cf74925b2c3ac586845b7ed3300147211d4099cc481a",
+      "bytes": 5919
+    },
+    {
+      "path": "video/旁白稿.txt",
+      "sha256": "244511607dc7a39309919cfcc73a6474b63e0d707f3dd2e5a5dd88c2e4825548",
+      "bytes": 2175
+    },
+    {
+      "path": "video/独立成片审查.md",
+      "sha256": "a17b913cd2c977a0b612eff43f62760105576e6241f7ad5734b24c422b0ba0b1",
+      "bytes": 6072
+    },
+    {
+      "path": "启动课件.ps1",
+      "sha256": "366cfdbdb0049a029203c1a39c7d86ec7b2ef1fe029c15ec9a7efc184c8b7660",
+      "bytes": 343
+    }
+  ],
+  "scope": "独立本地副本；保留完整 Git 历史；线上站点未修改；未迁移浏览器用户数据。"
+}

@@ -1,0 +1,139 @@
+{
+  "voice": "Microsoft Huihui Desktop, zh-CN, rate 2",
+  "duration": 120,
+  "sampleRate": 48000,
+  "cues": [
+    {
+      "cue": 0,
+      "rawTrimSeconds": 4.289,
+      "atempo": 1.0,
+      "finalSeconds": 4.282
+    },
+    {
+      "cue": 1,
+      "rawTrimSeconds": 5.122,
+      "atempo": 1.0,
+      "finalSeconds": 5.099
+    },
+    {
+      "cue": 2,
+      "rawTrimSeconds": 4.689,
+      "atempo": 1.0,
+      "finalSeconds": 4.665
+    },
+    {
+      "cue": 3,
+      "rawTrimSeconds": 4.676,
+      "atempo": 1.0,
+      "finalSeconds": 4.669
+    },
+    {
+      "cue": 4,
+      "rawTrimSeconds": 5.203,
+      "atempo": 1.0,
+      "finalSeconds": 5.191
+    },
+    {
+      "cue": 5,
+      "rawTrimSeconds": 4.335,
+      "atempo": 1.0,
+      "finalSeconds": 4.312
+    },
+    {
+      "cue": 6,
+      "rawTrimSeconds": 4.861,
+      "atempo": 1.0043,
+      "finalSeconds": 4.841
+    },
+    {
+      "cue": 7,
+      "rawTrimSeconds": 4.948,
+      "atempo": 1.0,
+      "finalSeconds": 4.925
+    },
+    {
+      "cue": 8,
+      "rawTrimSeconds": 5.664,
+      "atempo": 1.0411,
+      "finalSeconds": 5.419
+    },
+    {
+      "cue": 9,
+      "rawTrimSeconds": 3.865,
+      "atempo": 1.0,
+      "finalSeconds": 3.858
+    },
+    {
+      "cue": 10,
+      "rawTrimSeconds": 4.217,
+      "atempo": 1.0,
+      "finalSeconds": 4.193
+    },
+    {
+      "cue": 11,
+      "rawTrimSeconds": 5.017,
+      "atempo": 1.0,
+      "finalSeconds": 5.014
+    },
+    {
+      "cue": 12,
+      "rawTrimSeconds": 4.862,
+      "atempo": 1.0479,
+      "finalSeconds": 4.64
+    },
+    {
+      "cue": 13,
+      "rawTrimSeconds": 4.611,
+      "atempo": 1.0624,
+      "finalSeconds": 4.352
+    },
+    {
+      "cue": 14,
+      "rawTrimSeconds": 4.768,
+      "atempo": 1.0,
+      "finalSeconds": 4.765
+    },
+    {
+      "cue": 15,
+      "rawTrimSeconds": 4.798,
+      "atempo": 1.1876,
+      "finalSeconds": 4.049
+    },
+    {
+      "cue": 16,
+      "rawTrimSeconds": 4.181,
+      "atempo": 1.0349,
+      "finalSeconds": 4.046
+    },
+    {
+      "cue": 17,
+      "rawTrimSeconds": 5.078,
+      "atempo": 1.1437,
+      "finalSeconds": 4.445
+    },
+    {
+      "cue": 18,
+      "rawTrimSeconds": 5.764,
+      "atempo": 1.0999,
+      "finalSeconds": 5.218
+    },
+    {
+      "cue": 19,
+      "rawTrimSeconds": 4.727,
+      "atempo": 1.0,
+      "finalSeconds": 4.717
+    },
+    {
+      "cue": 20,
+      "rawTrimSeconds": 5.654,
+      "atempo": 1.1,
+      "finalSeconds": 5.151
+    },
+    {
+      "cue": 21,
+      "rawTrimSeconds": 5.111,
+      "atempo": 1.0,
+      "finalSeconds": 5.105
+    }
+  ]
+}

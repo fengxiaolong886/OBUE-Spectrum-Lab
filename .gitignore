@@ -1,0 +1,8 @@
+video/rendered/
+video/voice-raw/
+video/voice-trim/
+video/voice-fit/
+node_modules/
+*.mp4
+video/export/
+video/__pycache__/

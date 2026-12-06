@@ -1,0 +1,140 @@
+{
+  "aacToOriginalMixCorrelation": 0.9998987115618481,
+  "decodedSeconds": 120.0,
+  "allNarrationCuesAudible": true,
+  "subtitleCues": [
+    {
+      "start": 0.7,
+      "end": 5.0218750000000005,
+      "rms": 0.106,
+      "lines": 2
+    },
+    {
+      "start": 6.2,
+      "end": 11.3391875,
+      "rms": 0.1008,
+      "lines": 2
+    },
+    {
+      "start": 12.2,
+      "end": 16.905458333333332,
+      "rms": 0.1032,
+      "lines": 2
+    },
+    {
+      "start": 18,
+      "end": 22.709083333333332,
+      "rms": 0.0881,
+      "lines": 2
+    },
+    {
+      "start": 23.7,
+      "end": 28.93075,
+      "rms": 0.092,
+      "lines": 2
+    },
+    {
+      "start": 30.2,
+      "end": 34.55166666666666,
+      "rms": 0.1035,
+      "lines": 1
+    },
+    {
+      "start": 35.7,
+      "end": 40.581375,
+      "rms": 0.1022,
+      "lines": 1
+    },
+    {
+      "start": 40.9,
+      "end": 45.86485416666667,
+      "rms": 0.0974,
+      "lines": 2
+    },
+    {
+      "start": 46.3,
+      "end": 51.75883333333333,
+      "rms": 0.0969,
+      "lines": 2
+    },
+    {
+      "start": 52.2,
+      "end": 56.098145833333334,
+      "rms": 0.0986,
+      "lines": 1
+    },
+    {
+      "start": 57.6,
+      "end": 61.83329166666667,
+      "rms": 0.1084,
+      "lines": 1
+    },
+    {
+      "start": 62.9,
+      "end": 67.95420833333334,
+      "rms": 0.1167,
+      "lines": 2
+    },
+    {
+      "start": 68.4,
+      "end": 73.08045833333334,
+      "rms": 0.1011,
+      "lines": 1
+    },
+    {
+      "start": 73.4,
+      "end": 77.79158333333335,
+      "rms": 0.0925,
+      "lines": 1
+    },
+    {
+      "start": 78.2,
+      "end": 83.00522916666668,
+      "rms": 0.0998,
+      "lines": 2
+    },
+    {
+      "start": 83.8,
+      "end": 87.8893125,
+      "rms": 0.0838,
+      "lines": 1
+    },
+    {
+      "start": 88.2,
+      "end": 92.28622916666667,
+      "rms": 0.1006,
+      "lines": 1
+    },
+    {
+      "start": 92.6,
+      "end": 97.08541666666666,
+      "rms": 0.105,
+      "lines": 2
+    },
+    {
+      "start": 97.4,
+      "end": 102.65833333333335,
+      "rms": 0.1026,
+      "lines": 2
+    },
+    {
+      "start": 103.1,
+      "end": 107.85747916666666,
+      "rms": 0.0965,
+      "lines": 2
+    },
+    {
+      "start": 108.3,
+      "end": 113.49054166666667,
+      "rms": 0.093,
+      "lines": 2
+    },
+    {
+      "start": 113.8,
+      "end": 118.94485416666667,
+      "rms": 0.1026,
+      "lines": 2
+    }
+  ],
+  "alignment": "Original timed mix starts at MP4 audio PTS=0; burned subtitles sampled from same timed-cues.json at 30 fps."
+}

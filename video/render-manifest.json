@@ -1,0 +1,47 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 120,
+  "frames": 3600,
+  "visualSource": "dist/app.js + dist/model.js + dist/movie.js",
+  "segments": [
+    {
+      "part": 0,
+      "startFrame": 0,
+      "count": 600,
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\three-js-obue-obue-obue-obue\\work\\video\\rendered\\part-0.mp4"
+    },
+    {
+      "part": 1,
+      "startFrame": 600,
+      "count": 600,
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\three-js-obue-obue-obue-obue\\work\\video\\rendered\\part-1.mp4"
+    },
+    {
+      "part": 2,
+      "startFrame": 1200,
+      "count": 600,
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\three-js-obue-obue-obue-obue\\work\\video\\rendered\\part-2.mp4"
+    },
+    {
+      "part": 3,
+      "startFrame": 1800,
+      "count": 600,
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\three-js-obue-obue-obue-obue\\work\\video\\rendered\\part-3.mp4"
+    },
+    {
+      "part": 4,
+      "startFrame": 2400,
+      "count": 600,
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\three-js-obue-obue-obue-obue\\work\\video\\rendered\\part-4.mp4"
+    },
+    {
+      "part": 5,
+      "startFrame": 3000,
+      "count": 600,
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\three-js-obue-obue-obue-obue\\work\\video\\rendered\\part-5.mp4"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,1 @@
+{"name":"obue-energy-frontier","version":"1.0.0","type":"module","private":true,"scripts":{"dev":"node server.mjs","check":"node --check dist/app.js && node --check dist/model.js"}}
